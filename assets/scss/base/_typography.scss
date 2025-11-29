@@ -1,0 +1,23 @@
+// _typography.scss
+
+@use '../abstracts/variables';
+
+body {
+  line-height: 1.4;
+}
+
+h1 {
+  font-size: variables.$spacer * 1.2;
+}
+
+h2 {
+  font-size: variables.$spacer;
+}
+
+h3 {
+  font-size: variables.$spacer - 0.25;
+}
+
+.brand {
+  font-weight: 100;
+}

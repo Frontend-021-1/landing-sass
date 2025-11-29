@@ -1,0 +1,26 @@
+// main.scss # Manifest file
+
+// 1.abstracts
+@use './abstracts/variables';
+
+// 2.vendors
+
+// 3.base
+@use './base/reset';
+@use './base/base';
+@use './base/typography';
+
+// 4.layout
+@use './layout/container';
+@use './layout/header';
+@use './layout/hero';
+@use './layout/features';
+@use './layout/footer';
+
+// 5.components
+@use './components/button';
+@use './components/card';
+
+// 6.pages
+
+// 7.themes
