@@ -1,21 +1,27 @@
 // _typography.scss
 
 @use '../abstracts/variables';
+@use '../abstracts/mixins';
 
 body {
   line-height: 1.4;
 }
 
 h1 {
-  font-size: variables.$spacer * 1.2;
+  // font-size: variables.$spacer * 1.2;
+  @include mixins.responsive-font-size(variables.$spacer * 1.2)
 }
 
 h2 {
-  font-size: variables.$spacer;
+  // font-size: variables.$spacer;
+  @include mixins.responsive-font-size(variables.$spacer)
+
 }
 
 h3 {
-  font-size: variables.$spacer - 0.25;
+  // font-size: variables.$spacer - 0.25;
+  @include mixins.responsive-font-size(variables.$spacer - 0.25)
+
 }
 
 .brand {
